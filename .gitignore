@@ -1,0 +1,12 @@
+# 依存パッケージ（npm installで再生成できるので不要）
+node_modules/
+
+# ビルド成果物（npm run buildで再生成できるので不要）
+dist/
+
+# 環境変数ファイル（APIキーなど秘密情報が入る）
+.env
+.env.local
+
+# CDK関連
+cdk.out/
